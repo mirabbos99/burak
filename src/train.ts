@@ -1,5 +1,4 @@
 // Task M
-/* TASK M
 
 Array ichidagi har bir raqam uchun raqamning o'zi va uning kvadratidan tashkil topgan object hosil qilib qaytarsin.
 
@@ -17,9 +16,7 @@ function getSquareNumbers(numbers: number[]): SquareNumber[] {
   }));
 }
 
-// Sinab ko'rish:
 console.log(getSquareNumbers([1, 2, 3]));
-// Natija: [ { number: 1, square: 1 }, { number: 2, square: 4 }, { number: 3, square: 9 } ]
 
 
 
