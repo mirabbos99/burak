@@ -1,7 +1,7 @@
 import express from 'express';
 import path from "path";
 import router from './router';
-import routerAdmin from './'
+import routerAdmin from './routerAdmin';
 /* 1- ENTRANCE*/
 const app = express();
 console.log("__dirname",__dirname)
@@ -16,6 +16,6 @@ app.set("view engine", "ejs");
 /* 4-ROUTERS*/
 // SSR: EJS
 app.use('/admin',routerAdmin); // SSR: EJS
-app.use('/',router); // SPA:React       Middleware Design Pattern
+app.use('/', router); // SPA:React       Middleware Design Pattern
 
 export default app; // module.export bilan bir xil mantiq
