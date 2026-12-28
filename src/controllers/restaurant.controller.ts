@@ -30,4 +30,27 @@ restaurantController.getSignup = ( req: Request, res: Response) =>{
         console.log("Error,Signup Page:",error)
     }
 };
+
+restaurantController.processLogin = ( req: Request, res: Response) =>{
+    try{
+        
+        console.log("processLogin")
+        res.send('Done');
+    }
+    catch(error){
+        console.log("Error,processLogin:",error)
+    }
+};
+
+restaurantController.processSignup = ( req: Request, res: Response) =>{
+    try{
+        
+        console.log("processSignup")
+        res.send('Done');
+    }
+    catch(error){
+        console.log("Error,processSignup:",error)
+    }
+};
+
 export default restaurantController;
