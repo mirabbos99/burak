@@ -3,7 +3,7 @@ import path from "path";
 import router from './router';
 import routerAdmin from './routerAdmin';
 import morgan from 'morgan';
-import { MORGAN_FORMAT } from "./libs /types/config";
+import { MORGAN_FORMAT } from "./libs/types/config";
 /* 1- ENTRANCE*/
 const app = express();
 console.log("__dirname",__dirname)
