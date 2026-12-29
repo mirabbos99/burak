@@ -1,4 +1,4 @@
-import { MemberStatus, MemberType } from "../libs /enums/member.enum";
+import { MemberStatus, MemberType } from "../enums/member.enum";
 import { ObjectId } from "mongoose";
 
 export interface Member {

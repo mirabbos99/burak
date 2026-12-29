@@ -1,12 +1,23 @@
+// Task O
+function calculateSumOfNumbers(arr: any[]): number {
+  let sum = 0;
+  for (const item of arr) {
+    if (typeof item === "number" && !Number.isNaN(item)) {
+      sum += item;
+    }
+  }
+  return sum;
+}
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
 // Task N
 
-function palindromCheck(str: string): boolean {
-  const cleaned: string = str.toLowerCase().replace(/[^a-z0-9]/g, "");
-  return cleaned === cleaned.split("").reverse().join("");
-}
+// function palindromCheck(str: string): boolean {
+//   const cleaned: string = str.toLowerCase().replace(/[^a-z0-9]/g, "");
+//   return cleaned === cleaned.split("").reverse().join("");
+// }
 
-console.log(palindromCheck("Dad"));                        
-console.log(palindromCheck("A man a plan a canal Panama")); 
+// console.log(palindromCheck("Dad"));                        
+// console.log(palindromCheck("A man a plan a canal Panama")); 
 
 // Task M
 

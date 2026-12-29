@@ -15,7 +15,7 @@ class MemberService {
         .exec();
         console.log("exist:",exist)
         if(exist){
-            throw new Errors(HttpCode.BAD_REQUEST, Message.CREATE_FAILED);
+            throw new Errors(HttpCode.BAD_REQUEST, Message.UPDATE_FAILED);
         }
         try{
         const result = await this.memberModel.create(input);
