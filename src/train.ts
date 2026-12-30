@@ -1,14 +1,24 @@
-// Task O
-function calculateSumOfNumbers(arr: any[]): number {
-  let sum = 0;
-  for (const item of arr) {
-    if (typeof item === "number" && !Number.isNaN(item)) {
-      sum += item;
-    }
+// Task P
+function objectToArray(obj: Record<string, any>): [string, any][] {
+  const result: [string, any][] = [];
+  for (const key in obj) {
+    result.push([key, obj[key]]);
   }
-  return sum;
+  return result;
 }
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+console.log(objectToArray({ a: 10, b: 20 }));
+
+// Task O
+// function calculateSumOfNumbers(arr: any[]): number {
+//   let sum = 0;
+//   for (const item of arr) {
+//     if (typeof item === "number" && !Number.isNaN(item)) {
+//       sum += item;
+//     }
+//   }
+//   return sum;
+// }
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
 // Task N
 
 // function palindromCheck(str: string): boolean {

@@ -41,7 +41,7 @@ const member = await this.memberModel
 .exec();
 if(!member) throw new Errors(HttpCode.NOT_FOUND, Message.NO_MEMBER_NICK);
 
-const isMatch = bcrypt.compare(
+const isMatch = await bcrypt.compare(
     input.memberPassword, 
     member.memberPassword
 );
