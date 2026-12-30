@@ -28,3 +28,9 @@ export interface MemberInput {
     memberPoints?: number;
 
 }
+
+export interface loginInput {
+    memberNick: string;
+    memberPassword: string;
+    
+}

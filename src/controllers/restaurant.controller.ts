@@ -1,7 +1,7 @@
  import express,{Request, Response} from 'express';
 import  { T } from '../libs/types/common';
 import MemberService from "../models/Member.service";
-import { MemberInput } from "../libs/types/member";
+import { loginInput, MemberInput } from "../libs/types/member";
 import { MemberType } from "../libs/enums/member.enum";
 const restaurantController: T = {};
 restaurantController.goHome = ( req: Request, res: Response) =>{
@@ -32,14 +32,21 @@ restaurantController.getSignup = ( req: Request, res: Response) =>{
     }
 };
 
-restaurantController.processLogin = ( req: Request, res: Response) =>{
+restaurantController.processLogin = async ( req: Request, res: Response) =>{
     try{
         
-        console.log("processLogin")
-        res.send('Done');
+        console.log("processLogin");
+        console.log("req.body:",req.body)
+        const input: loginInput = req.body;
+
+        const memberService = new MemberService();
+        const result = await memberService.processLogin(input);
+
+        res.send(result);
     }
     catch(error){
         console.log("Error,processLogin:",error)
+        res.send(error)
     }
 };
 

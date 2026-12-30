@@ -14,13 +14,14 @@ const memberSchema = new Schema({
     },
     memberNick: {
         type: String,
-        unique: true,
-        sparse:true,
+        index: {unique: true,
+        sparse:true},
         required: true,
     },
     memberPhone: {
         type: String,
-         unique: true,
+         index: {unique: true,
+         sparse:true},
          sparse:true,
         required: true,
     },
