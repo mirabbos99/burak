@@ -15,7 +15,8 @@ mongoose.connect(process.env.MONGO_URL as string, {})
     console.log('MongoDB connection succed');
     const PORT = process.env.PORT ?? 3003; 
     app.listen(PORT, function() {
-        console.log(`The serves is runnig succefully on prot: ${PORT}`);
+        console.info(`The serves is runnig succefully on portt: ${PORT}`);
+        console.info(`Admin project on http://localhost:${PORT}/admin \n`)
     })
 })
 .catch(err => console.log('ERROR on connection on MongoDB', err))

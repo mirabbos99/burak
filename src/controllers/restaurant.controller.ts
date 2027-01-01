@@ -7,7 +7,7 @@ const restaurantController: T = {};
 restaurantController.goHome = ( req: Request, res: Response) =>{
     try{
         console.log("goHome")
-        res.send('Home Page');
+        res.render('home');
     }
     catch(error){
         console.log("Error,goHome:",error)
@@ -16,8 +16,8 @@ restaurantController.goHome = ( req: Request, res: Response) =>{
 
 restaurantController.getSignup = ( req: Request, res: Response) =>{
     try{
-        console.log("getSignup")
-       res.send('Signup Page');
+        console.log("signup")
+       res.render('signup');
     }
     catch(error){
         console.log("Error,Signup Page:",error)
@@ -27,7 +27,7 @@ restaurantController.getSignup = ( req: Request, res: Response) =>{
 restaurantController.getLogin = ( req: Request, res: Response) =>{
     try{
         console.log("getLogin")
-        res.send('Login Page');
+        res.render('login');
     }
     catch(error){
         console.log("Error,Login Page'",error)
@@ -45,7 +45,7 @@ restaurantController.processSignup = async ( req: Request, res: Response) =>{
 
         const memberService = new MemberService();
         const result = await memberService.processSignup(newMember); 
-       // TODO: SESSIONS integration
+       // TODO: SESSIONS AUTHENTICATION
         res.send(result);
     }
     catch(error){
@@ -63,7 +63,7 @@ restaurantController.processLogin = async ( req: Request, res: Response) =>{
 
         const memberService = new MemberService();
         const result = await memberService.processLogin(input);
-       // TODO: SESSIONS integration
+       // TODO: SESSIONS AUTHENTICATION
         res.send(result);
     }
     catch(error){
