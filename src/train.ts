@@ -1,12 +1,21 @@
-// Task P
-function objectToArray(obj: Record<string, any>): [string, any][] {
-  const result: [string, any][] = [];
-  for (const key in obj) {
-    result.push([key, obj[key]]);
-  }
-  return result;
+// Task Q
+
+function hasProperty(obj: object, key: string): boolean {
+  return Object.prototype.hasOwnProperty.call(obj, key);
 }
-console.log(objectToArray({ a: 10, b: 20 }));
+
+console.log(hasProperty({ name: "BMW" }, "name"));  // true
+console.log(hasProperty({ name: "BMW" }, "model")); // false
+
+// Task P
+// function objectToArray(obj: Record<string, any>): [string, any][] {
+//   const result: [string, any][] = [];
+//   for (const key in obj) {
+//     result.push([key, obj[key]]);
+//   }
+//   return result;
+// }
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 // Task O
 // function calculateSumOfNumbers(arr: any[]): number {
